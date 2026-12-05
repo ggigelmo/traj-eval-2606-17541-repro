@@ -1,0 +1,18 @@
+[
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "dqn",
+  "shaped": false,
+  "seed": 0,
+  "call_id": "fc-01M93MK0PT99VEY7Z5YCV3SS6M"
+ },
+ {
+  "fn": "train_one",
+  "domain": "doorkey",
+  "algo": "ppo",
+  "shaped": false,
+  "seed": 0,
+  "call_id": "fc-01M93MK0RF12MPA5KQ4MDFM506"
+ }
+]

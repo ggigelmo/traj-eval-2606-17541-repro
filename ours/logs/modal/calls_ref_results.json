@@ -1,0 +1,62 @@
+[
+ {
+  "fn": "reference",
+  "domain": "taxi",
+  "call_id": "fc-01M93MNQZH50YB9G1G09Q4W1V8",
+  "status": "done",
+  "result": [
+   {
+    "domain": "taxi",
+    "system": "oracle",
+    "SR": 1.0,
+    "PR": 1.0
+   },
+   {
+    "domain": "taxi",
+    "system": "random",
+    "SR": 0.05,
+    "PR": 0.22
+   }
+  ]
+ },
+ {
+  "fn": "reference",
+  "domain": "doorkey",
+  "call_id": "fc-01M93MNR1AATA9F9DD1Z6N3XPM",
+  "status": "done",
+  "result": [
+   {
+    "domain": "doorkey",
+    "system": "oracle",
+    "SR": 1.0,
+    "PR": 1.0
+   },
+   {
+    "domain": "doorkey",
+    "system": "random",
+    "SR": 0.0625,
+    "PR": 0.4444444444444444
+   }
+  ]
+ },
+ {
+  "fn": "reference",
+  "domain": "fourrooms",
+  "call_id": "fc-01M93MNR37MS6C8F270YY743N9",
+  "status": "done",
+  "result": [
+   {
+    "domain": "fourrooms",
+    "system": "oracle",
+    "SR": 1.0,
+    "PR": 1.0
+   },
+   {
+    "domain": "fourrooms",
+    "system": "random",
+    "SR": 0.05,
+    "PR": 0.175
+   }
+  ]
+ }
+]

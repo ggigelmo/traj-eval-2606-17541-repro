@@ -1,0 +1,166 @@
+{
+ "return=official|tol=0.0": {
+  "per_task": {
+   "tac": {
+    "SR": 80.88095238095238,
+    "PR": 49.77619047619048,
+    "SPL": 76.00952380952381,
+    "LR": 32.30952380952381,
+    "RPP": 35.3,
+    "IPP": 35.3,
+    "models": 16,
+    "instances": 175,
+    "comparisons": 21000
+   }
+  },
+  "mean": {
+   "SR": 80.88095238095238,
+   "PR": 49.77619047619048,
+   "SPL": 76.00952380952381,
+   "LR": 32.30952380952381,
+   "RPP": 35.3,
+   "IPP": 35.3
+  },
+  "systems": [
+   "20241217_OpenHands-0.14.2-gemini-1.5-pro",
+   "20241217_OpenHands-0.14.2-gemini-2.0-flash",
+   "20241217_OpenHands-0.14.2-gpt-4o-2024-08-06",
+   "20241217_OpenHands-0.14.2-llama-3.1-405b",
+   "20241217_OpenHands-0.14.2-llama-3.1-70b",
+   "20241217_OpenHands-0.14.2-llama-3.3-70b",
+   "20241217_OpenHands-0.14.2-nova-pro-v1:0",
+   "20241217_OpenHands-0.14.2-qwen2-72b",
+   "20241217_OpenHands-0.14.2-qwen2.5-72b",
+   "20241217_OpenHands-0.14.2-sonnet-20241022",
+   "20250510_OWL-RolePlay-gpt-4o-o3-mini",
+   "20250510_OpenHands-0.28.1-gemini-2.5-pro",
+   "20250510_OpenHands-0.28.1-sonnet-20250219",
+   "20250614_OpenHands-Versa-claude-3.7-sonnet",
+   "20250614_OpenHands-Versa-claude-sonnet-4",
+   "20251110_TTE-MatrixAgent-Deepseek-V3.2"
+  ]
+ },
+ "return=official|tol=1e-09": {
+  "per_task": {
+   "tac": {
+    "SR": 80.88095238095238,
+    "PR": 49.77619047619048,
+    "SPL": 76.00952380952381,
+    "LR": 32.30952380952381,
+    "RPP": 35.3,
+    "IPP": 35.3,
+    "models": 16,
+    "instances": 175,
+    "comparisons": 21000
+   }
+  },
+  "mean": {
+   "SR": 80.88095238095238,
+   "PR": 49.77619047619048,
+   "SPL": 76.00952380952381,
+   "LR": 32.30952380952381,
+   "RPP": 35.3,
+   "IPP": 35.3
+  },
+  "systems": [
+   "20241217_OpenHands-0.14.2-gemini-1.5-pro",
+   "20241217_OpenHands-0.14.2-gemini-2.0-flash",
+   "20241217_OpenHands-0.14.2-gpt-4o-2024-08-06",
+   "20241217_OpenHands-0.14.2-llama-3.1-405b",
+   "20241217_OpenHands-0.14.2-llama-3.1-70b",
+   "20241217_OpenHands-0.14.2-llama-3.3-70b",
+   "20241217_OpenHands-0.14.2-nova-pro-v1:0",
+   "20241217_OpenHands-0.14.2-qwen2-72b",
+   "20241217_OpenHands-0.14.2-qwen2.5-72b",
+   "20241217_OpenHands-0.14.2-sonnet-20241022",
+   "20250510_OWL-RolePlay-gpt-4o-o3-mini",
+   "20250510_OpenHands-0.28.1-gemini-2.5-pro",
+   "20250510_OpenHands-0.28.1-sonnet-20250219",
+   "20250614_OpenHands-Versa-claude-3.7-sonnet",
+   "20250614_OpenHands-Versa-claude-sonnet-4",
+   "20251110_TTE-MatrixAgent-Deepseek-V3.2"
+  ]
+ },
+ "return=fraction|tol=0.0": {
+  "per_task": {
+   "tac": {
+    "SR": 80.88095238095238,
+    "PR": 49.77619047619048,
+    "SPL": 76.00952380952381,
+    "LR": 32.30952380952381,
+    "RPP": 36.1,
+    "IPP": 36.1,
+    "models": 16,
+    "instances": 175,
+    "comparisons": 21000
+   }
+  },
+  "mean": {
+   "SR": 80.88095238095238,
+   "PR": 49.77619047619048,
+   "SPL": 76.00952380952381,
+   "LR": 32.30952380952381,
+   "RPP": 36.1,
+   "IPP": 36.1
+  },
+  "systems": [
+   "20241217_OpenHands-0.14.2-gemini-1.5-pro",
+   "20241217_OpenHands-0.14.2-gemini-2.0-flash",
+   "20241217_OpenHands-0.14.2-gpt-4o-2024-08-06",
+   "20241217_OpenHands-0.14.2-llama-3.1-405b",
+   "20241217_OpenHands-0.14.2-llama-3.1-70b",
+   "20241217_OpenHands-0.14.2-llama-3.3-70b",
+   "20241217_OpenHands-0.14.2-nova-pro-v1:0",
+   "20241217_OpenHands-0.14.2-qwen2-72b",
+   "20241217_OpenHands-0.14.2-qwen2.5-72b",
+   "20241217_OpenHands-0.14.2-sonnet-20241022",
+   "20250510_OWL-RolePlay-gpt-4o-o3-mini",
+   "20250510_OpenHands-0.28.1-gemini-2.5-pro",
+   "20250510_OpenHands-0.28.1-sonnet-20250219",
+   "20250614_OpenHands-Versa-claude-3.7-sonnet",
+   "20250614_OpenHands-Versa-claude-sonnet-4",
+   "20251110_TTE-MatrixAgent-Deepseek-V3.2"
+  ]
+ },
+ "return=fraction|tol=1e-09": {
+  "per_task": {
+   "tac": {
+    "SR": 80.88095238095238,
+    "PR": 49.77619047619048,
+    "SPL": 76.00952380952381,
+    "LR": 32.30952380952381,
+    "RPP": 36.1,
+    "IPP": 36.1,
+    "models": 16,
+    "instances": 175,
+    "comparisons": 21000
+   }
+  },
+  "mean": {
+   "SR": 80.88095238095238,
+   "PR": 49.77619047619048,
+   "SPL": 76.00952380952381,
+   "LR": 32.30952380952381,
+   "RPP": 36.1,
+   "IPP": 36.1
+  },
+  "systems": [
+   "20241217_OpenHands-0.14.2-gemini-1.5-pro",
+   "20241217_OpenHands-0.14.2-gemini-2.0-flash",
+   "20241217_OpenHands-0.14.2-gpt-4o-2024-08-06",
+   "20241217_OpenHands-0.14.2-llama-3.1-405b",
+   "20241217_OpenHands-0.14.2-llama-3.1-70b",
+   "20241217_OpenHands-0.14.2-llama-3.3-70b",
+   "20241217_OpenHands-0.14.2-nova-pro-v1:0",
+   "20241217_OpenHands-0.14.2-qwen2-72b",
+   "20241217_OpenHands-0.14.2-qwen2.5-72b",
+   "20241217_OpenHands-0.14.2-sonnet-20241022",
+   "20250510_OWL-RolePlay-gpt-4o-o3-mini",
+   "20250510_OpenHands-0.28.1-gemini-2.5-pro",
+   "20250510_OpenHands-0.28.1-sonnet-20250219",
+   "20250614_OpenHands-Versa-claude-3.7-sonnet",
+   "20250614_OpenHands-Versa-claude-sonnet-4",
+   "20251110_TTE-MatrixAgent-Deepseek-V3.2"
+  ]
+ }
+}

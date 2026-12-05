@@ -1,0 +1,68 @@
+[
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "dqn",
+  "shaped": false,
+  "seed": 0,
+  "call_id": "fc-01M93MK0PT99VEY7Z5YCV3SS6M",
+  "status": "done",
+  "result": [
+   {
+    "domain": "taxi",
+    "system": "dqn-s0-100pct",
+    "algo": "dqn",
+    "shaped": false,
+    "seed": 0,
+    "steps": 4000,
+    "train_seconds": 5.102159738540649,
+    "SR": 0.0,
+    "PR": 0.0
+   }
+  ]
+ },
+ {
+  "fn": "train_one",
+  "domain": "doorkey",
+  "algo": "ppo",
+  "shaped": false,
+  "seed": 0,
+  "call_id": "fc-01M93MK0RF12MPA5KQ4MDFM506",
+  "status": "done",
+  "result": [
+   {
+    "domain": "doorkey",
+    "system": "ppo-s0-33pct",
+    "algo": "ppo",
+    "shaped": false,
+    "seed": 0,
+    "steps": 3333,
+    "train_seconds": 8.984215497970581,
+    "SR": 0.0,
+    "PR": 0.4027777777777777
+   },
+   {
+    "domain": "doorkey",
+    "system": "ppo-s0-67pct",
+    "algo": "ppo",
+    "shaped": false,
+    "seed": 0,
+    "steps": 6667,
+    "train_seconds": 17.855262279510498,
+    "SR": 0.0,
+    "PR": 0.2847222222222222
+   },
+   {
+    "domain": "doorkey",
+    "system": "ppo-s0-100pct",
+    "algo": "ppo",
+    "shaped": false,
+    "seed": 0,
+    "steps": 10000,
+    "train_seconds": 26.633154153823853,
+    "SR": 0.0,
+    "PR": 0.2569444444444444
+   }
+  ]
+ }
+]

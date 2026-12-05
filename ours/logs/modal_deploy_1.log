@@ -1,0 +1,152 @@
+Building image im-ZWwiWS8fX1UX2eOoy2m9hh
+
+=> Step 0: FROM base
+
+=> Step 1: RUN python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+Looking in indexes: https://download.pytorch.org/whl/cpu
+Collecting torch==2.5.1
+  Downloading torch-2.5.1%2Bcpu-cp313-cp313-linux_x86_64.whl (174.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 174.7/174.7 MB 65.4 MB/s  0:00:02
+Collecting filelock (from torch==2.5.1)
+  Downloading filelock-4.2.4-py3-none-any.whl.metadata (2.0 kB)
+Collecting typing-extensions>=4.8.0 (from torch==2.5.1)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting networkx (from torch==2.5.1)
+  Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+Collecting jinja2 (from torch==2.5.1)
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec (from torch==2.5.1)
+  Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting setuptools (from torch==2.5.1)
+  Downloading setuptools-78.1.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting sympy==1.13.1 (from torch==2.5.1)
+  Downloading sympy-1.13.1-py3-none-any.whl.metadata (12 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy==1.13.1->torch==2.5.1)
+  Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch==2.5.1)
+  Downloading markupsafe-3.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Downloading sympy-1.13.1-py3-none-any.whl (6.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 76.3 MB/s  0:00:00
+Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 195.9 MB/s  0:00:00
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading filelock-4.2.4-py3-none-any.whl (162 kB)
+Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 231.5 MB/s  0:00:00
+Downloading setuptools-78.1.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 89.3 MB/s  0:00:00
+Installing collected packages: mpmath, typing-extensions, sympy, setuptools, networkx, MarkupSafe, fsspec, filelock, jinja2, torch
+
+Successfully installed MarkupSafe-3.0.3 filelock-4.2.4 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 setuptools-78.1.0 sympy-1.13.1 torch-2.5.1+cpu typing-extensions-4.16.0
+Saving image...
+Image saved, took 5.78s
+
+Built image im-ZWwiWS8fX1UX2eOoy2m9hh in 37.70s
+
+
+Building image im-H9fGLIYvt9JxFTLg6d2Cju
+
+=> Step 0: FROM base
+
+=> Step 1: RUN python -m pip install gymnasium==1.0.0 minigrid==3.0.0 numpy==2.5.5 sb3-contrib==2.5.0 stable-baselines3==2.5.0
+Looking in indexes: http://pypi-mirror.modal.local:5555/simple
+Collecting gymnasium==1.0.0
+  Downloading gymnasium-1.0.0-py3-none-any.whl.metadata (9.5 kB)
+Collecting minigrid==3.0.0
+  Downloading minigrid-3.0.0-py3-none-any.whl.metadata (6.7 kB)
+Collecting numpy==2.5.5
+  Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting sb3-contrib==2.5.0
+  Downloading sb3_contrib-2.5.0-py3-none-any.whl.metadata (4.1 kB)
+Collecting stable-baselines3==2.5.0
+  Downloading stable_baselines3-2.5.0-py3-none-any.whl.metadata (4.8 kB)
+Collecting cloudpickle>=1.2.0 (from gymnasium==1.0.0)
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Requirement already satisfied: typing-extensions>=4.3.0 in ./usr/local/lib/python3.13/site-packages (from gymnasium==1.0.0) (4.16.0)
+Collecting farama-notifications>=0.0.1 (from gymnasium==1.0.0)
+  Downloading farama_notifications-0.0.6-py3-none-any.whl.metadata (729 bytes)
+Collecting pygame>=2.4.0 (from minigrid==3.0.0)
+  Downloading pygame-2.6.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (12 kB)
+Requirement already satisfied: torch<3.0,>=2.3 in ./usr/local/lib/python3.13/site-packages (from stable-baselines3==2.5.0) (2.5.1+cpu)
+Collecting pandas (from stable-baselines3==2.5.0)
+  Downloading pandas-3.1.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+Collecting matplotlib (from stable-baselines3==2.5.0)
+  Downloading matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+Requirement already satisfied: filelock in ./usr/local/lib/python3.13/site-packages (from torch<3.0,>=2.3->stable-baselines3==2.5.0) (4.2.4)
+Requirement already satisfied: networkx in ./usr/local/lib/python3.13/site-packages (from torch<3.0,>=2.3->stable-baselines3==2.5.0) (3.7)
+Requirement already satisfied: jinja2 in ./usr/local/lib/python3.13/site-packages (from torch<3.0,>=2.3->stable-baselines3==2.5.0) (3.1.6)
+Requirement already satisfied: fsspec in ./usr/local/lib/python3.13/site-packages (from torch<3.0,>=2.3->stable-baselines3==2.5.0) (2026.9.0)
+Requirement already satisfied: setuptools in ./usr/local/lib/python3.13/site-packages (from torch<3.0,>=2.3->stable-baselines3==2.5.0) (78.1.0)
+Requirement already satisfied: sympy==1.13.1 in ./usr/local/lib/python3.13/site-packages (from torch<3.0,>=2.3->stable-baselines3==2.5.0) (1.13.1)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in ./usr/local/lib/python3.13/site-packages (from sympy==1.13.1->torch<3.0,>=2.3->stable-baselines3==2.5.0) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in ./usr/local/lib/python3.13/site-packages (from jinja2->torch<3.0,>=2.3->stable-baselines3==2.5.0) (3.0.3)
+Collecting contourpy>=1.0.1 (from matplotlib->stable-baselines3==2.5.0)
+  Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+Collecting cycler>=0.10 (from matplotlib->stable-baselines3==2.5.0)
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.28.2 (from matplotlib->stable-baselines3==2.5.0)
+  Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib->stable-baselines3==2.5.0)
+  Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Requirement already satisfied: packaging>=20.0 in ./usr/local/lib/python3.13/site-packages (from matplotlib->stable-baselines3==2.5.0) (26.3)
+Collecting pillow>=9 (from matplotlib->stable-baselines3==2.5.0)
+  Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting pyparsing>=3 (from matplotlib->stable-baselines3==2.5.0)
+  Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Collecting python-dateutil>=2.7 (from matplotlib->stable-baselines3==2.5.0)
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from python-dateutil>=2.7->matplotlib->stable-baselines3==2.5.0)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading gymnasium-1.0.0-py3-none-any.whl (958 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 958.1/958.1 kB 741.4 MB/s  0:00:00
+Downloading minigrid-3.0.0-py3-none-any.whl (136 kB)
+Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 812.4 MB/s  0:00:00
+Downloading sb3_contrib-2.5.0-py3-none-any.whl (92 kB)
+Downloading stable_baselines3-2.5.0-py3-none-any.whl (183 kB)
+Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Downloading farama_notifications-0.0.6-py3-none-any.whl (2.9 kB)
+Downloading pygame-2.6.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (14.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.0/14.0 MB 201.4 MB/s  0:00:00
+Downloading matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 1.1 GB/s  0:00:00
+Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (384 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 1.1 GB/s  0:00:00
+Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 943.9 MB/s  0:00:00
+Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 961.3 MB/s  0:00:00
+Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading pandas-3.1.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 1.0 GB/s  0:00:00
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: farama-notifications, tzdata, pyparsing, pygame, pillow, numpy, kiwisolver, fonttools, cycler, cloudpickle, python-dateutil, gymnasium, contourpy, pandas, minigrid, matplotlib, stable-baselines3, sb3-contrib
+
+Successfully installed cloudpickle-3.1.3 contourpy-1.4.0 cycler-0.12.1 farama-notifications-0.0.6 fonttools-4.69.1 gymnasium-1.0.0 kiwisolver-1.5.1 matplotlib-3.11.2 minigrid-3.0.0 numpy-2.5.5 pandas-3.1.2 pillow-13.0.0 pygame-2.6.1 pyparsing-3.3.3 python-dateutil-4.0.0 sb3-contrib-2.5.0 stable-baselines3-2.5.0 tzdata-2026.6
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+Saving image...
+Image saved, took 2.09s
+
+Built image im-H9fGLIYvt9JxFTLg6d2Cju in 17.38s
+
+
+✓ Created objects.
+├── ✓ Uploaded /workspace/traj-eval-repro/code/modal_app.py
+├── ✓ Uploaded /workspace/traj-eval-repro/code/table8_agentboard.py
+├── ✓ Uploaded /workspace/traj-eval-repro/code/sgrl
+├── ✓ Uploaded 
+│   /workspace/traj-eval-repro/code/../data/agentboard/baseline_results
+├── ✓ Created Function train_one.
+├── ✓ Created Function reference.
+└── ✓ Created Function ab_token.
+✓ App deployed in 60.074s! 🎉
+
+View Deployment: https://modal.com/apps/ggigelmo/main/deployed/traj-eval-repro

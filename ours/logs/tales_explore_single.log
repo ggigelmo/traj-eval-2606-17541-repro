@@ -1,0 +1,32 @@
+jericho 54 55 {'SR': 98.25, 'PR': 50.67, 'SPL': 98.02, 'LR': 44.19, 'RPP': 45.08, 'IPP': 45.52}
+scienceworld 54 30 {'SR': 60.02, 'PR': 28.39, 'SPL': 48.02, 'LR': 12.94, 'RPP': 13.57, 'IPP': 14.43}
+first TALES mean {'SR': 79.13, 'PR': 39.53, 'SPL': 73.02, 'LR': 28.56, 'RPP': 29.33, 'IPP': 29.98}
+paper      SR 84.05 PR 27.61 SPL 80.73 LR 22.66 RPP 23.04 IPP 23.18
+jericho 54 55 {'SR': 98.49, 'PR': 51.3, 'SPL': 98.27, 'LR': 44.56, 'RPP': 45.49, 'IPP': 45.93}
+scienceworld 54 30 {'SR': 59.77, 'PR': 28.28, 'SPL': 47.44, 'LR': 12.61, 'RPP': 13.28, 'IPP': 14.24}
+random TALES mean {'SR': 79.13, 'PR': 39.79, 'SPL': 72.86, 'LR': 28.58, 'RPP': 29.39, 'IPP': 30.09}
+paper      SR 84.05 PR 27.61 SPL 80.73 LR 22.66 RPP 23.04 IPP 23.18
+jericho 54 55 {'SR': 99.0, 'PR': 52.1, 'SPL': 98.93, 'LR': 45.43, 'RPP': 46.37, 'IPP': 46.79}
+scienceworld 54 30 {'SR': 59.98, 'PR': 28.09, 'SPL': 48.11, 'LR': 12.83, 'RPP': 13.57, 'IPP': 14.39}
+last TALES mean {'SR': 79.49, 'PR': 40.1, 'SPL': 73.52, 'LR': 29.13, 'RPP': 29.97, 'IPP': 30.59}
+paper      SR 84.05 PR 27.61 SPL 80.73 LR 22.66 RPP 23.04 IPP 23.18
+jericho 54 55 {'SR': 97.68, 'PR': 43.75, 'SPL': 97.4, 'LR': 36.29, 'RPP': 37.54, 'IPP': 38.27}
+scienceworld 54 30 {'SR': 54.89, 'PR': 31.02, 'SPL': 36.6, 'LR': 9.93, 'RPP': 10.54, 'IPP': 11.48}
+best TALES mean {'SR': 76.28, 'PR': 37.39, 'SPL': 67.0, 'LR': 23.11, 'RPP': 24.04, 'IPP': 24.87}
+paper      SR 84.05 PR 27.61 SPL 80.73 LR 22.66 RPP 23.04 IPP 23.18
+jericho 54 55 {'SR': 99.31, 'PR': 60.1, 'SPL': 99.29, 'LR': 54.87, 'RPP': 55.44, 'IPP': 55.72}
+scienceworld 54 30 {'SR': 68.68, 'PR': 28.03, 'SPL': 62.17, 'LR': 17.24, 'RPP': 17.96, 'IPP': 18.64}
+worst TALES mean {'SR': 84.0, 'PR': 44.07, 'SPL': 80.73, 'LR': 36.05, 'RPP': 36.7, 'IPP': 37.18}
+paper      SR 84.05 PR 27.61 SPL 80.73 LR 22.66 RPP 23.04 IPP 23.18
+jericho 54 55 {'SR': 99.31, 'PR': 37.93, 'SPL': 99.22, 'LR': 35.67, 'RPP': 35.93, 'IPP': 36.06}
+scienceworld 54 30 {'SR': 68.68, 'PR': 17.14, 'SPL': 62.06, 'LR': 9.48, 'RPP': 9.92, 'IPP': 10.1}
+mean TALES mean {'SR': 84.0, 'PR': 27.53, 'SPL': 80.64, 'LR': 22.58, 'RPP': 22.93, 'IPP': 23.08}
+paper      SR 84.05 PR 27.61 SPL 80.73 LR 22.66 RPP 23.04 IPP 23.18
+jericho 54 55 {'SR': 99.31, 'PR': 37.93, 'SPL': 99.22, 'LR': 35.67, 'RPP': 35.93, 'IPP': 36.06}
+scienceworld 53 30 {'SR': 68.85, 'PR': 17.16, 'SPL': 62.25, 'LR': 9.52, 'RPP': 9.96, 'IPP': 10.14}
+mean TALES mean {'SR': 84.08, 'PR': 27.54, 'SPL': 80.74, 'LR': 22.6, 'RPP': 22.95, 'IPP': 23.1}
+paper      SR 84.05 PR 27.61 SPL 80.73 LR 22.66 RPP 23.04 IPP 23.18
+PRFINAL jericho 54 55 {'SR': 99.31, 'PR': 39.46, 'SPL': 99.22, 'LR': 35.67, 'RPP': 35.93, 'IPP': 36.06}
+PRFINAL scienceworld 53 30 {'SR': 68.85, 'PR': 17.47, 'SPL': 62.25, 'LR': 9.52, 'RPP': 9.96, 'IPP': 10.14}
+PRFINAL mean TALES mean {'SR': 84.08, 'PR': 28.47, 'SPL': 80.74, 'LR': 22.6, 'RPP': 22.95, 'IPP': 23.1}
+PRFINAL paper      SR 84.05 PR 27.61 SPL 80.73 LR 22.66 RPP 23.04 IPP 23.18

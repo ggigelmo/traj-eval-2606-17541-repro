@@ -1,0 +1,7 @@
+mean_over_transcripts|tol=0.0 {'SR': 84.08, 'PR': 27.54, 'SPL': 80.74, 'LR': 22.6, 'RPP': 22.95, 'IPP': 23.1} {'jericho': (54, 55), 'scienceworld': (53, 30)}
+mean_over_transcripts|tol=1e-09 {'SR': 84.08, 'PR': 27.84, 'SPL': 80.74, 'LR': 22.6, 'RPP': 23.26, 'IPP': 24.22} {'jericho': (54, 55), 'scienceworld': (53, 30)}
+first_transcript|tol=0.0 {'SR': 79.21, 'PR': 39.54, 'SPL': 73.11, 'LR': 28.59, 'RPP': 29.35, 'IPP': 30.0} {'jericho': (54, 55), 'scienceworld': (53, 30)}
+random_transcript|tol=0.0 {'SR': 79.33, 'PR': 39.96, 'SPL': 73.11, 'LR': 28.76, 'RPP': 29.59, 'IPP': 30.19} {'jericho': (54, 55), 'scienceworld': (53, 30)}
+best_transcript|tol=0.0 {'SR': 76.34, 'PR': 37.39, 'SPL': 66.96, 'LR': 23.02, 'RPP': 23.99, 'IPP': 24.75} {'jericho': (54, 55), 'scienceworld': (53, 30)}
+worst_transcript|tol=0.0 {'SR': 84.08, 'PR': 44.09, 'SPL': 80.82, 'LR': 36.09, 'RPP': 36.73, 'IPP': 37.22} {'jericho': (54, 55), 'scienceworld': (53, 30)}
+paper TALES: SR 84.05 PR 27.61 SPL 80.73 LR 22.66 RPP 23.04 IPP 23.18

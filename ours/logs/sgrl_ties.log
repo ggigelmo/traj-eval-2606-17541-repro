@@ -1,0 +1,9 @@
+tol=0.0 {'SR': 60.87, 'PR': 51.46, 'SPL': 51.64, 'LR': 38.28, 'RPP': 39.71, 'IPP': 40.8} {'doorkey': (30, 48), 'fourrooms': (26, 100), 'taxi': (20, 100)}
+   doorkey {'SR': 50.42, 'PR': 31.91, 'SPL': 31.84, 'LR': 2.46, 'RPP': 6.66, 'IPP': 9.52}
+   fourrooms {'SR': 80.24, 'PR': 76.77, 'SPL': 76.9, 'LR': 73.2, 'RPP': 73.26, 'IPP': 73.28}
+   taxi {'SR': 51.95, 'PR': 45.71, 'SPL': 46.17, 'LR': 39.18, 'RPP': 39.21, 'IPP': 39.58}
+tol=1e-09 {'SR': 60.87, 'PR': 51.46, 'SPL': 51.64, 'LR': 38.28, 'RPP': 40.35, 'IPP': 41.71} {'doorkey': (30, 48), 'fourrooms': (26, 100), 'taxi': (20, 100)}
+   doorkey {'SR': 50.42, 'PR': 31.91, 'SPL': 31.84, 'LR': 2.46, 'RPP': 8.58, 'IPP': 12.26}
+   fourrooms {'SR': 80.24, 'PR': 76.77, 'SPL': 76.9, 'LR': 73.2, 'RPP': 73.26, 'IPP': 73.28}
+   taxi {'SR': 51.95, 'PR': 45.71, 'SPL': 46.17, 'LR': 39.18, 'RPP': 39.21, 'IPP': 39.58}
+paper SGRL: SR 56.1 PR 53.08 SPL 47.74 LR 44.49 RPP 44.63 IPP 44.66 ; models doorkey 30 fourrooms 26 taxi 18

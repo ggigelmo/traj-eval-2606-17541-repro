@@ -1,0 +1,21 @@
+[taxi ppo sh=1] {"domain": "taxi", "system": "ppo-shaped-s0-100pct", "algo": "ppo", "shaped": true, "seed": 0, "steps": 8000, "train_seconds": 10.21026611328125, "SR": 0.08, "PR": 0.27}
+[taxi ppo sh=1] [{'domain': 'taxi', 'system': 'ppo-shaped-s0-100pct', 'algo': 'ppo', 'shaped': True, 'seed': 0, 'steps': 8000, 'train_seconds': 10.21026611328125, 'SR': 0.08, 'PR': 0.27}]
+[taxi ppo] wall 13s
+[taxi dqn sh=0] {"domain": "taxi", "system": "dqn-s0-100pct", "algo": "dqn", "shaped": false, "seed": 0, "steps": 8000, "train_seconds": 4.806072235107422, "SR": 0.0, "PR": 0.0}
+[taxi dqn sh=0] [{'domain': 'taxi', 'system': 'dqn-s0-100pct', 'algo': 'dqn', 'shaped': False, 'seed': 0, 'steps': 8000, 'train_seconds': 4.806072235107422, 'SR': 0.0, 'PR': 0.0}]
+[taxi dqn] wall 8s
+[taxi qrdqn sh=0] {"domain": "taxi", "system": "qrdqn-s0-100pct", "algo": "qrdqn", "shaped": false, "seed": 0, "steps": 2000, "train_seconds": 6.706330060958862, "SR": 0.0, "PR": 0.005}
+[taxi qrdqn sh=0] [{'domain': 'taxi', 'system': 'qrdqn-s0-100pct', 'algo': 'qrdqn', 'shaped': False, 'seed': 0, 'steps': 2000, 'train_seconds': 6.706330060958862, 'SR': 0.0, 'PR': 0.005}]
+[taxi qrdqn] wall 9s
+[doorkey ppo sh=1] {"domain": "doorkey", "system": "ppo-shaped-s0-67pct", "algo": "ppo", "shaped": true, "seed": 0, "steps": 13333, "train_seconds": 10.986632585525513, "SR": 0.25, "PR": 0.6458333333333334}
+[doorkey ppo sh=1] {"domain": "doorkey", "system": "ppo-shaped-s0-100pct", "algo": "ppo", "shaped": true, "seed": 0, "steps": 20000, "train_seconds": 16.72034978866577, "SR": 0.0, "PR": 0.3680555555555555}
+[doorkey ppo sh=1] [{'domain': 'doorkey', 'system': 'ppo-shaped-s0-33pct', 'algo': 'ppo', 'shaped': True, 'seed': 0, 'steps': 6667, 'train_seconds': 5.454770803451538, 'SR': 0.020833333333333332, 'PR': 0.4305555555555555}, {'domain': 'doorkey', 'system': 'ppo-shaped-s0-67pct', 'algo': 'ppo', 'shaped': True, 'seed': 0,
+[doorkey ppo] wall 22s
+[doorkey a2c sh=0] {"domain": "doorkey", "system": "a2c-s0-67pct", "algo": "a2c", "shaped": false, "seed": 0, "steps": 13333, "train_seconds": 11.11244511604309, "SR": 0.10416666666666667, "PR": 0.36111111111111116}
+[doorkey a2c sh=0] {"domain": "doorkey", "system": "a2c-s0-100pct", "algo": "a2c", "shaped": false, "seed": 0, "steps": 20000, "train_seconds": 16.452486038208008, "SR": 0.0, "PR": 0.4027777777777777}
+[doorkey a2c sh=0] [{'domain': 'doorkey', 'system': 'a2c-s0-33pct', 'algo': 'a2c', 'shaped': False, 'seed': 0, 'steps': 6667, 'train_seconds': 5.61671781539917, 'SR': 0.0, 'PR': 0.4027777777777777}, {'domain': 'doorkey', 'system': 'a2c-s0-67pct', 'algo': 'a2c', 'shaped': False, 'seed': 0, 'steps': 13333, 'train_second
+[doorkey a2c] wall 23s
+[fourrooms weakppo sh=1] {"domain": "fourrooms", "system": "weakppo-shaped-s0-50pct", "algo": "weakppo", "shaped": true, "seed": 0, "steps": 10000, "train_seconds": 10.547334909439087, "SR": 0.04, "PR": 0.155}
+[fourrooms weakppo sh=1] {"domain": "fourrooms", "system": "weakppo-shaped-s0-100pct", "algo": "weakppo", "shaped": true, "seed": 0, "steps": 20000, "train_seconds": 20.83361792564392, "SR": 0.04, "PR": 0.15}
+[fourrooms weakppo sh=1] [{'domain': 'fourrooms', 'system': 'weakppo-shaped-s0-50pct', 'algo': 'weakppo', 'shaped': True, 'seed': 0, 'steps': 10000, 'train_seconds': 10.547334909439087, 'SR': 0.04, 'PR': 0.155}, {'domain': 'fourrooms', 'system': 'weakppo-shaped-s0-100pct', 'algo': 'weakppo', 'shaped': True, 'seed': 0, 'step
+[fourrooms weakppo] wall 23s

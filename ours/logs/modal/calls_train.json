@@ -1,0 +1,338 @@
+[
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "ppo",
+  "shaped": false,
+  "seed": 0,
+  "call_id": "fc-01M93MNN2NR8BEYDZPHJYA5NEA"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "ppo",
+  "shaped": true,
+  "seed": 0,
+  "call_id": "fc-01M93MNN4BGW8PVWC2E73KW5EZ"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "ppo",
+  "shaped": false,
+  "seed": 1,
+  "call_id": "fc-01M93MNN667HH8Z0GFNFXFSZ4Q"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "ppo",
+  "shaped": true,
+  "seed": 1,
+  "call_id": "fc-01M93MNN7VBCG6XET89GWEY87P"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "ppo",
+  "shaped": false,
+  "seed": 2,
+  "call_id": "fc-01M93MNNA9JFHY8H1338EH2WSB"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "ppo",
+  "shaped": true,
+  "seed": 2,
+  "call_id": "fc-01M93MNND4CJREKRTWR840YRST"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "dqn",
+  "shaped": false,
+  "seed": 0,
+  "call_id": "fc-01M93MNNEW3PXERBGS7WM1NEKE"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "dqn",
+  "shaped": true,
+  "seed": 0,
+  "call_id": "fc-01M93MNNGGNHAPKRS471JA2YME"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "dqn",
+  "shaped": false,
+  "seed": 1,
+  "call_id": "fc-01M93MNNJFTSDWYK0BFP2KT66B"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "dqn",
+  "shaped": true,
+  "seed": 1,
+  "call_id": "fc-01M93MNNMEGR8CGM149DMV5EV3"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "dqn",
+  "shaped": false,
+  "seed": 2,
+  "call_id": "fc-01M93MNNP1VHMBZCPWQFSEV3RY"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "dqn",
+  "shaped": true,
+  "seed": 2,
+  "call_id": "fc-01M93MNNR02X4SKQX59KWYGV7Z"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "qrdqn",
+  "shaped": false,
+  "seed": 0,
+  "call_id": "fc-01M93MNNSYGFDTC536FA1GKNWF"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "qrdqn",
+  "shaped": true,
+  "seed": 0,
+  "call_id": "fc-01M93MNNVNBZRFXM0XXMPGDSK3"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "qrdqn",
+  "shaped": false,
+  "seed": 1,
+  "call_id": "fc-01M93MNNXBQCR09SS1Q5BMZNCS"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "qrdqn",
+  "shaped": true,
+  "seed": 1,
+  "call_id": "fc-01M93MNNZ0TSC79KB7R2JFN8EK"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "qrdqn",
+  "shaped": false,
+  "seed": 2,
+  "call_id": "fc-01M93MNP0RS5KG0C2KMNPAQXFF"
+ },
+ {
+  "fn": "train_one",
+  "domain": "taxi",
+  "algo": "qrdqn",
+  "shaped": true,
+  "seed": 2,
+  "call_id": "fc-01M93MNP2XZJ50F6S9QW5YNGZK"
+ },
+ {
+  "fn": "train_one",
+  "domain": "doorkey",
+  "algo": "ppo",
+  "shaped": false,
+  "seed": 0,
+  "call_id": "fc-01M93MNP4J73CSKV3CHES5VT5K"
+ },
+ {
+  "fn": "train_one",
+  "domain": "doorkey",
+  "algo": "ppo",
+  "shaped": true,
+  "seed": 0,
+  "call_id": "fc-01M93MNP683VAFJKHB8TVWQNH8"
+ },
+ {
+  "fn": "train_one",
+  "domain": "doorkey",
+  "algo": "ppo",
+  "shaped": false,
+  "seed": 1,
+  "call_id": "fc-01M93MNP896GPB9R50GV9QDJA8"
+ },
+ {
+  "fn": "train_one",
+  "domain": "doorkey",
+  "algo": "ppo",
+  "shaped": true,
+  "seed": 1,
+  "call_id": "fc-01M93MNP9VXCM3H36279GVR0MH"
+ },
+ {
+  "fn": "train_one",
+  "domain": "doorkey",
+  "algo": "a2c",
+  "shaped": false,
+  "seed": 0,
+  "call_id": "fc-01M93MNPBST0RHKPJQP42ECHG2"
+ },
+ {
+  "fn": "train_one",
+  "domain": "doorkey",
+  "algo": "a2c",
+  "shaped": true,
+  "seed": 0,
+  "call_id": "fc-01M93MNPDT1F1TSK8TRKXPQ3BP"
+ },
+ {
+  "fn": "train_one",
+  "domain": "doorkey",
+  "algo": "a2c",
+  "shaped": false,
+  "seed": 1,
+  "call_id": "fc-01M93MNPFRCFJ2G7DDNRBZ2BXG"
+ },
+ {
+  "fn": "train_one",
+  "domain": "doorkey",
+  "algo": "a2c",
+  "shaped": true,
+  "seed": 1,
+  "call_id": "fc-01M93MNPJ1C3HXJBK5WR98530S"
+ },
+ {
+  "fn": "train_one",
+  "domain": "doorkey",
+  "algo": "weakppo",
+  "shaped": false,
+  "seed": 0,
+  "call_id": "fc-01M93MNPKZMT5EJEMJP1Y271HP"
+ },
+ {
+  "fn": "train_one",
+  "domain": "doorkey",
+  "algo": "weakppo",
+  "shaped": true,
+  "seed": 0,
+  "call_id": "fc-01M93MNPNM23S44PTTQXDH5P8V"
+ },
+ {
+  "fn": "train_one",
+  "domain": "doorkey",
+  "algo": "weakppo",
+  "shaped": false,
+  "seed": 1,
+  "call_id": "fc-01M93MNPQM7R8E3NM8Q4089WRD"
+ },
+ {
+  "fn": "train_one",
+  "domain": "doorkey",
+  "algo": "weakppo",
+  "shaped": true,
+  "seed": 1,
+  "call_id": "fc-01M93MNPSQSHQCQ351VQ9BHARZ"
+ },
+ {
+  "fn": "train_one",
+  "domain": "fourrooms",
+  "algo": "ppo",
+  "shaped": false,
+  "seed": 0,
+  "call_id": "fc-01M93MNPVRRBGRDMDTCSZQBEW1"
+ },
+ {
+  "fn": "train_one",
+  "domain": "fourrooms",
+  "algo": "ppo",
+  "shaped": true,
+  "seed": 0,
+  "call_id": "fc-01M93MNPXJ7CFXZ95AEA3WMSS0"
+ },
+ {
+  "fn": "train_one",
+  "domain": "fourrooms",
+  "algo": "ppo",
+  "shaped": false,
+  "seed": 1,
+  "call_id": "fc-01M93MNPZG60PHBCB34ZKM5AX3"
+ },
+ {
+  "fn": "train_one",
+  "domain": "fourrooms",
+  "algo": "ppo",
+  "shaped": true,
+  "seed": 1,
+  "call_id": "fc-01M93MNQ1MSM943PYXQ53S3JFW"
+ },
+ {
+  "fn": "train_one",
+  "domain": "fourrooms",
+  "algo": "a2c",
+  "shaped": false,
+  "seed": 0,
+  "call_id": "fc-01M93MNQ3CDVNV6MKCCYRQKZTP"
+ },
+ {
+  "fn": "train_one",
+  "domain": "fourrooms",
+  "algo": "a2c",
+  "shaped": true,
+  "seed": 0,
+  "call_id": "fc-01M93MNQ59HCPJFQDCJFWY5NPQ"
+ },
+ {
+  "fn": "train_one",
+  "domain": "fourrooms",
+  "algo": "a2c",
+  "shaped": false,
+  "seed": 1,
+  "call_id": "fc-01M93MNQ78DAQF17P540EQ1DKR"
+ },
+ {
+  "fn": "train_one",
+  "domain": "fourrooms",
+  "algo": "a2c",
+  "shaped": true,
+  "seed": 1,
+  "call_id": "fc-01M93MNQ8Y4S7BB4181AAFT9Y5"
+ },
+ {
+  "fn": "train_one",
+  "domain": "fourrooms",
+  "algo": "weakppo",
+  "shaped": false,
+  "seed": 0,
+  "call_id": "fc-01M93MNQAGE1CFEED9FGXZ6AMH"
+ },
+ {
+  "fn": "train_one",
+  "domain": "fourrooms",
+  "algo": "weakppo",
+  "shaped": true,
+  "seed": 0,
+  "call_id": "fc-01M93MNQCJ4QN9AJQ0EBKYC853"
+ },
+ {
+  "fn": "train_one",
+  "domain": "fourrooms",
+  "algo": "weakppo",
+  "shaped": false,
+  "seed": 1,
+  "call_id": "fc-01M93MNQE38QCEB04191KE94HN"
+ },
+ {
+  "fn": "train_one",
+  "domain": "fourrooms",
+  "algo": "weakppo",
+  "shaped": true,
+  "seed": 1,
+  "call_id": "fc-01M93MNQFWWESG8YF4R6RV6QTT"
+ }
+]
