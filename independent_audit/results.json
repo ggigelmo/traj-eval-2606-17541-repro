@@ -1,0 +1,677 @@
+{
+  "paper_table": {
+    "AB": {
+      "SR": 78.88,
+      "PR": 43.49,
+      "SPL": 75.87,
+      "LR": 33.27,
+      "RPP": 34.93,
+      "IPP": 36.11
+    },
+    "TAC": {
+      "SR": 80.88,
+      "PR": 49.78,
+      "SPL": 76.01,
+      "LR": 32.3,
+      "RPP": 34.75,
+      "IPP": 34.75
+    },
+    "OHI": {
+      "SR": 74.56,
+      "PR": 74.56,
+      "SPL": 36.77,
+      "LR": 36.77,
+      "RPP": 36.77,
+      "IPP": 36.77
+    },
+    "TALES": {
+      "SR": 84.05,
+      "PR": 27.61,
+      "SPL": 80.73,
+      "LR": 22.66,
+      "RPP": 23.04,
+      "IPP": 23.18
+    },
+    "SGRL": {
+      "SR": 56.1,
+      "PR": 53.08,
+      "SPL": 47.74,
+      "LR": 44.49,
+      "RPP": 44.63,
+      "IPP": 44.66
+    },
+    "Mean": {
+      "SR": 74.9,
+      "PR": 49.71,
+      "SPL": 63.42,
+      "LR": 33.9,
+      "RPP": 34.82,
+      "IPP": 35.09
+    }
+  },
+  "choices": {
+    "AB": "12 models (drop deepseek-67b, empty score_state). Six Table-4 tasks. f from score_state jumps. Exact float equality. IPP scores a segment only when both trajectories have reached its start.",
+    "TAC": "16 systems with all 175 tasks (drop two 41-task runs and MUSE). Step = agent action count (n_actions). Return = final_result/final_total, one jump at that step. Half-credit score kept as a sensitivity.",
+    "OHI": "output.jsonl, success = report resolved_ids, step = agent ActionEvent count. Pairwise on instances both systems recorded. Drop Trinity-Large-Thinking from SWE-bench so the model count is 21. Keep all 20 pinned SWT-bench models (paper says 18; which two to drop is not identified).",
+    "TALES": "Jericho and ScienceWorld only. Drop models present on fewer than 30 games (54 and 53 models). One trajectory per (model, game) = equal-weight average of per-transcript running-max curves, negatives clipped, cap 1. PR equality tolerance 1e-9; preference-sum tolerance 1e-8.",
+    "SGRL": "Rebuilt rollouts as shipped, including all 20 Taxi systems (paper says 18). Not the authors' trajectories.",
+    "average": "Unweighted mean of task tie rates inside a benchmark, then unweighted mean of benchmark rates.",
+    "IPP": "both_started. The literal endpoint-infinity sum, which scores a segment even when its start was never reached, is stored as AB_ipp_endpoint_inf."
+  },
+  "benchmarks": {
+    "AB": {
+      "recomputed": {
+        "SR": 78.87988629598063,
+        "PR": 43.491910781013075,
+        "SPL": 75.8682250375304,
+        "LR": 33.26897616662686,
+        "RPP": 34.92760791587252,
+        "IPP": 36.105989975710095
+      },
+      "rounded_2dp": {
+        "SR": 78.88,
+        "PR": 43.49,
+        "SPL": 75.87,
+        "LR": 33.27,
+        "RPP": 34.93,
+        "IPP": 36.11
+      },
+      "paper": {
+        "SR": 78.88,
+        "PR": 43.49,
+        "SPL": 75.87,
+        "LR": 33.27,
+        "RPP": 34.93,
+        "IPP": 36.11
+      },
+      "deviation_pp": {
+        "SR": -0.0001137040193697203,
+        "PR": 0.0019107810130734038,
+        "SPL": -0.0017749624696108413,
+        "LR": -0.0010238333731464877,
+        "RPP": -0.002392084127478711,
+        "IPP": -0.004010024289904379
+      },
+      "matches_printed_2dp": {
+        "SR": true,
+        "PR": true,
+        "SPL": true,
+        "LR": true,
+        "RPP": true,
+        "IPP": true
+      }
+    },
+    "TAC": {
+      "recomputed": {
+        "SR": 80.88095238095238,
+        "PR": 49.77619047619048,
+        "SPL": 76.00952380952381,
+        "LR": 32.30952380952381,
+        "RPP": 36.1,
+        "IPP": 36.1
+      },
+      "rounded_2dp": {
+        "SR": 80.88,
+        "PR": 49.78,
+        "SPL": 76.01,
+        "LR": 32.31,
+        "RPP": 36.1,
+        "IPP": 36.1
+      },
+      "paper": {
+        "SR": 80.88,
+        "PR": 49.78,
+        "SPL": 76.01,
+        "LR": 32.3,
+        "RPP": 34.75,
+        "IPP": 34.75
+      },
+      "deviation_pp": {
+        "SR": 0.0009523809523841464,
+        "PR": -0.003809523809522375,
+        "SPL": -0.0004761904761920732,
+        "LR": 0.009523809523813043,
+        "RPP": 1.3500000000000014,
+        "IPP": 1.3500000000000014
+      },
+      "matches_printed_2dp": {
+        "SR": true,
+        "PR": true,
+        "SPL": true,
+        "LR": false,
+        "RPP": false,
+        "IPP": false
+      }
+    },
+    "OHI": {
+      "recomputed": {
+        "SR": 74.48619840255033,
+        "PR": 74.48619840255033,
+        "SPL": 35.69618331246408,
+        "LR": 35.69618331246408,
+        "RPP": 35.69618331246408,
+        "IPP": 35.69618331246408
+      },
+      "rounded_2dp": {
+        "SR": 74.49,
+        "PR": 74.49,
+        "SPL": 35.7,
+        "LR": 35.7,
+        "RPP": 35.7,
+        "IPP": 35.7
+      },
+      "paper": {
+        "SR": 74.56,
+        "PR": 74.56,
+        "SPL": 36.77,
+        "LR": 36.77,
+        "RPP": 36.77,
+        "IPP": 36.77
+      },
+      "deviation_pp": {
+        "SR": -0.0738015974496733,
+        "PR": -0.0738015974496733,
+        "SPL": -1.073816687535924,
+        "LR": -1.073816687535924,
+        "RPP": -1.073816687535924,
+        "IPP": -1.073816687535924
+      },
+      "matches_printed_2dp": {
+        "SR": false,
+        "PR": false,
+        "SPL": false,
+        "LR": false,
+        "RPP": false,
+        "IPP": false
+      }
+    },
+    "TALES": {
+      "recomputed": {
+        "SR": 84.07920659052245,
+        "PR": 27.647892863052938,
+        "SPL": 80.76504041835727,
+        "LR": 22.139780944136938,
+        "RPP": 23.055032910188224,
+        "IPP": 24.551226737221057
+      },
+      "rounded_2dp": {
+        "SR": 84.08,
+        "PR": 27.65,
+        "SPL": 80.77,
+        "LR": 22.14,
+        "RPP": 23.06,
+        "IPP": 24.55
+      },
+      "paper": {
+        "SR": 84.05,
+        "PR": 27.61,
+        "SPL": 80.73,
+        "LR": 22.66,
+        "RPP": 23.04,
+        "IPP": 23.18
+      },
+      "deviation_pp": {
+        "SR": 0.029206590522449005,
+        "PR": 0.03789286305293871,
+        "SPL": 0.03504041835726923,
+        "LR": -0.5202190558630626,
+        "RPP": 0.015032910188224946,
+        "IPP": 1.3712267372210576
+      },
+      "matches_printed_2dp": {
+        "SR": false,
+        "PR": false,
+        "SPL": false,
+        "LR": false,
+        "RPP": false,
+        "IPP": false
+      }
+    },
+    "SGRL": {
+      "recomputed": {
+        "SR": 60.86698605488079,
+        "PR": 51.46196245107316,
+        "SPL": 51.63707540291932,
+        "LR": 38.281236705084254,
+        "RPP": 39.706937606320544,
+        "IPP": 40.79612008210919
+      },
+      "rounded_2dp": {
+        "SR": 60.87,
+        "PR": 51.46,
+        "SPL": 51.64,
+        "LR": 38.28,
+        "RPP": 39.71,
+        "IPP": 40.8
+      },
+      "paper": {
+        "SR": 56.1,
+        "PR": 53.08,
+        "SPL": 47.74,
+        "LR": 44.49,
+        "RPP": 44.63,
+        "IPP": 44.66
+      },
+      "deviation_pp": {
+        "SR": 4.766986054880789,
+        "PR": -1.6180375489268357,
+        "SPL": 3.89707540291932,
+        "LR": -6.208763294915748,
+        "RPP": -4.923062393679459,
+        "IPP": -3.863879917890806
+      },
+      "matches_printed_2dp": {
+        "SR": false,
+        "PR": false,
+        "SPL": false,
+        "LR": false,
+        "RPP": false,
+        "IPP": false
+      }
+    },
+    "Mean": {
+      "recomputed": {
+        "SR": 75.83864594497732,
+        "PR": 49.372830994775995,
+        "SPL": 63.99520959615897,
+        "LR": 32.33914018756719,
+        "RPP": 33.89715234896907,
+        "IPP": 34.64990402150089
+      },
+      "rounded_2dp": {
+        "SR": 75.84,
+        "PR": 49.37,
+        "SPL": 64.0,
+        "LR": 32.34,
+        "RPP": 33.9,
+        "IPP": 34.65
+      },
+      "paper": {
+        "SR": 74.9,
+        "PR": 49.71,
+        "SPL": 63.42,
+        "LR": 33.9,
+        "RPP": 34.82,
+        "IPP": 35.09
+      },
+      "deviation_pp": {
+        "SR": 0.9386459449773099,
+        "PR": -0.3371690052240055,
+        "SPL": 0.5752095961589703,
+        "LR": -1.5608598124328097,
+        "RPP": -0.9228476510309278,
+        "IPP": -0.44009597849911586
+      },
+      "matches_printed_2dp": {
+        "SR": false,
+        "PR": false,
+        "SPL": false,
+        "LR": false,
+        "RPP": false,
+        "IPP": false
+      }
+    }
+  },
+  "per_task": {
+    "AB": {
+      "alfworld": {
+        "SR": 84.14744459520578,
+        "PR": 53.08683853459973,
+        "SPL": 83.22026232473993,
+        "LR": 47.67073722297603,
+        "RPP": 49.89823609226594,
+        "IPP": 50.85933966530981,
+        "comparisons": 8844
+      },
+      "babyai": {
+        "SR": 76.32575757575758,
+        "PR": 52.056277056277054,
+        "SPL": 69.66991341991341,
+        "LR": 40.71969696969697,
+        "RPP": 42.78950216450217,
+        "IPP": 43.777056277056275,
+        "comparisons": 7392
+      },
+      "pddl": {
+        "SR": 81.61616161616162,
+        "PR": 44.5959595959596,
+        "SPL": 80.02525252525253,
+        "LR": 37.65151515151515,
+        "RPP": 39.19191919191919,
+        "IPP": 40.80808080808081,
+        "comparisons": 3960
+      },
+      "scienceworld": {
+        "SR": 85.38720538720538,
+        "PR": 47.81144781144781,
+        "SPL": 84.27609427609427,
+        "LR": 42.18855218855219,
+        "RPP": 43.417508417508415,
+        "IPP": 44.17508417508417,
+        "comparisons": 5940
+      },
+      "tool-query": {
+        "SR": 68.96464646464646,
+        "PR": 28.78787878787879,
+        "SPL": 65.70707070707071,
+        "LR": 14.595959595959595,
+        "RPP": 16.792929292929294,
+        "IPP": 18.88888888888889,
+        "comparisons": 3960
+      },
+      "webshop": {
+        "SR": 76.83810213690691,
+        "PR": 34.61306289991549,
+        "SPL": 72.31075697211155,
+        "LR": 16.78739587106121,
+        "RPP": 17.475552336110106,
+        "IPP": 18.127490039840637,
+        "comparisons": 16566
+      }
+    },
+    "OHI": {
+      "gaia": {
+        "SR": 64.19730725110185,
+        "PR": 64.19730725110185,
+        "SPL": 28.288957314496166,
+        "LR": 28.288957314496166,
+        "RPP": 28.288957314496166,
+        "IPP": 28.288957314496166,
+        "comparisons": 33126,
+        "models": 22,
+        "instances_in_union": 165
+      },
+      "swe-bench": {
+        "SR": 83.3893758681803,
+        "PR": 83.3893758681803,
+        "SPL": 21.443694017339656,
+        "LR": 21.443694017339656,
+        "RPP": 21.443694017339656,
+        "IPP": 21.443694017339656,
+        "comparisons": 104385,
+        "models": 21,
+        "instances_in_union": 500
+      },
+      "swe-bench-multimodal": {
+        "SR": 85.06493506493507,
+        "PR": 85.06493506493507,
+        "SPL": 70.2059659090909,
+        "LR": 70.2059659090909,
+        "RPP": 70.2059659090909,
+        "IPP": 70.2059659090909,
+        "comparisons": 19712,
+        "models": 21,
+        "instances_in_union": 102
+      },
+      "swt-bench": {
+        "SR": 65.29317542598409,
+        "PR": 65.29317542598409,
+        "SPL": 22.846116008929584,
+        "LR": 22.846116008929584,
+        "RPP": 22.846116008929584,
+        "IPP": 22.846116008929584,
+        "comparisons": 79287,
+        "models": 20,
+        "instances_in_union": 433
+      }
+    },
+    "TALES": {
+      "jericho": {
+        "SR": 99.3050024408417,
+        "PR": 38.043729606125225,
+        "SPL": 99.2780247167339,
+        "LR": 35.14555124482927,
+        "RPP": 35.981860692171324,
+        "IPP": 37.20356619819635,
+        "comparisons": 77842,
+        "models": 54,
+        "instances": 55,
+        "mean_max_step": 35.80860433604336
+      },
+      "scienceworld": {
+        "SR": 68.85341074020319,
+        "PR": 17.252056119980647,
+        "SPL": 62.25205611998065,
+        "LR": 9.134010643444606,
+        "RPP": 10.128205128205128,
+        "IPP": 11.898887276245766,
+        "comparisons": 41340,
+        "models": 53,
+        "instances": 30,
+        "mean_max_step": 32.032075471698114
+      }
+    },
+    "SGRL": {
+      "doorkey": {
+        "SR": 50.416666666666664,
+        "PR": 31.906130268199234,
+        "SPL": 31.839080459770116,
+        "LR": 2.4616858237547894,
+        "RPP": 6.657088122605364,
+        "IPP": 9.521072796934867,
+        "comparisons": 20880,
+        "systems": 30,
+        "instances": 48
+      },
+      "fourrooms": {
+        "SR": 80.23692307692308,
+        "PR": 76.76923076923077,
+        "SPL": 76.89846153846153,
+        "LR": 73.20307692307692,
+        "RPP": 73.25846153846153,
+        "IPP": 73.28307692307692,
+        "comparisons": 32500,
+        "systems": 26,
+        "instances": 100
+      },
+      "taxi": {
+        "SR": 51.94736842105263,
+        "PR": 45.71052631578947,
+        "SPL": 46.17368421052632,
+        "LR": 39.17894736842105,
+        "RPP": 39.205263157894734,
+        "IPP": 39.584210526315786,
+        "comparisons": 19000,
+        "systems": 20,
+        "instances": 100
+      }
+    }
+  },
+  "sensitivity": {
+    "AB_ipp_endpoint_inf": 35.3030238884273,
+    "AB_models": [
+      "claude2",
+      "codellama-13b",
+      "codellama-34b",
+      "gpt-35-turbo",
+      "gpt-35-turbo-16k",
+      "gpt-4",
+      "lemur-70b",
+      "llama2-13b",
+      "llama2-70b",
+      "mistral-7b",
+      "text-davinci-003",
+      "vicuna-13b-16k"
+    ],
+    "AB_mean_max_step": {
+      "alfworld": 2.7767412935323383,
+      "babyai": 2.7269345238095237,
+      "pddl": 5.552777777777778,
+      "scienceworld": 3.6953703703703704,
+      "tool-query": 3.313888888888889,
+      "webshop": 4.576361221779549
+    },
+    "TAC_half_credit_score": {
+      "SR": 80.88095238095238,
+      "PR": 49.77619047619048,
+      "SPL": 76.00952380952381,
+      "LR": 32.30952380952381,
+      "RPP": 35.3,
+      "IPP": 35.3,
+      "comparisons": 21000
+    },
+    "TAC_systems": [
+      "20241217_OpenHands-0.14.2-gemini-1.5-pro",
+      "20241217_OpenHands-0.14.2-gemini-2.0-flash",
+      "20241217_OpenHands-0.14.2-gpt-4o-2024-08-06",
+      "20241217_OpenHands-0.14.2-llama-3.1-405b",
+      "20241217_OpenHands-0.14.2-llama-3.1-70b",
+      "20241217_OpenHands-0.14.2-llama-3.3-70b",
+      "20241217_OpenHands-0.14.2-nova-pro-v1:0",
+      "20241217_OpenHands-0.14.2-qwen2-72b",
+      "20241217_OpenHands-0.14.2-qwen2.5-72b",
+      "20241217_OpenHands-0.14.2-sonnet-20241022",
+      "20250510_OWL-RolePlay-gpt-4o-o3-mini",
+      "20250510_OpenHands-0.28.1-gemini-2.5-pro",
+      "20250510_OpenHands-0.28.1-sonnet-20250219",
+      "20250614_OpenHands-Versa-claude-3.7-sonnet",
+      "20250614_OpenHands-Versa-claude-sonnet-4",
+      "20251110_TTE-MatrixAgent-Deepseek-V3.2"
+    ],
+    "TAC_lr_rounded_1dp": 32.3,
+    "TALES_raw_then_running_max": {
+      "SR": 84.04516327200545,
+      "PR": 27.616753750265367,
+      "SPL": 80.73099709984028,
+      "LR": 22.140423270901408,
+      "RPP": 23.07634582186856,
+      "IPP": 24.55485518424573,
+      "comparisons": 119182,
+      "per_game_mean_max_step": {
+        "jericho": 33.06266937669377,
+        "scienceworld": 31.856603773584904
+      }
+    },
+    "TALES_runmax_reach_tol_1e-12": {
+      "SR": 84.07920659052245,
+      "PR": 27.647892863052938,
+      "SPL": 80.76504041835727,
+      "LR": 22.573692157760128,
+      "RPP": 23.055032910188224,
+      "IPP": 23.52869321202127,
+      "comparisons": 119182
+    },
+    "AB_with_reach_tol_1e-12": {
+      "SR": 78.87988629598063,
+      "PR": 43.491910781013075,
+      "SPL": 75.8682250375304,
+      "LR": 33.26897616662686,
+      "RPP": 34.928613992575805,
+      "IPP": 36.10900820581996,
+      "comparisons": 46662
+    },
+    "four_benchmark_mean_excluding_sgrl": {
+      "SR": 79.58156091750145,
+      "PR": 48.8505481307017,
+      "SPL": 67.08474314446889,
+      "LR": 30.85361605818792,
+      "RPP": 32.44470603463121,
+      "IPP": 33.11335000634881,
+      "comparisons": 423354
+    },
+    "OHI_models": {
+      "gaia": [
+        "DeepSeek-V3.2-Reasoner",
+        "GLM-4.7",
+        "GLM-5",
+        "GPT-5.2",
+        "GPT-5.2-Codex",
+        "GPT-5.4",
+        "Gemini-3-Flash",
+        "Gemini-3-Pro",
+        "Gemini-3.1-Pro",
+        "Kimi-K2-Thinking",
+        "Kimi-K2.5",
+        "MiniMax-M2.1",
+        "MiniMax-M2.5",
+        "MiniMax-M2.7",
+        "Nemotron-3-Nano",
+        "Nemotron-3-Super",
+        "Qwen3-Coder-480B",
+        "Qwen3-Coder-Next",
+        "claude-opus-4-5",
+        "claude-opus-4-6",
+        "claude-sonnet-4-5",
+        "claude-sonnet-4-6"
+      ],
+      "swe-bench": [
+        "DeepSeek-V3.2-Reasoner",
+        "GLM-4.7",
+        "GLM-5",
+        "GPT-5.2",
+        "GPT-5.2-Codex",
+        "GPT-5.4",
+        "Gemini-3-Flash",
+        "Gemini-3-Pro",
+        "Gemini-3.1-Pro",
+        "Kimi-K2-Thinking",
+        "Kimi-K2.5",
+        "MiniMax-M2.1",
+        "MiniMax-M2.5",
+        "MiniMax-M2.7",
+        "Nemotron-3-Nano",
+        "Qwen3-Coder-480B",
+        "Qwen3-Coder-Next",
+        "claude-opus-4-5",
+        "claude-opus-4-6",
+        "claude-sonnet-4-5",
+        "claude-sonnet-4-6"
+      ],
+      "swe-bench-multimodal": [
+        "DeepSeek-V3.2-Reasoner",
+        "GLM-4.7",
+        "GLM-5",
+        "GPT-5.2",
+        "GPT-5.2-Codex",
+        "GPT-5.4",
+        "Gemini-3-Flash",
+        "Gemini-3-Pro",
+        "Gemini-3.1-Pro",
+        "Kimi-K2-Thinking",
+        "Kimi-K2.5",
+        "MiniMax-M2.1",
+        "MiniMax-M2.5",
+        "MiniMax-M2.7",
+        "Nemotron-3-Nano",
+        "Qwen3-Coder-480B",
+        "Qwen3-Coder-Next",
+        "claude-opus-4-5",
+        "claude-opus-4-6",
+        "claude-sonnet-4-5",
+        "claude-sonnet-4-6"
+      ],
+      "swt-bench": [
+        "DeepSeek-V3.2-Reasoner",
+        "GLM-4.7",
+        "GLM-5",
+        "GPT-5.2",
+        "GPT-5.2-Codex",
+        "GPT-5.4",
+        "Gemini-3-Flash",
+        "Gemini-3-Pro",
+        "Gemini-3.1-Pro",
+        "Kimi-K2-Thinking",
+        "Kimi-K2.5",
+        "MiniMax-M2.1",
+        "MiniMax-M2.5",
+        "MiniMax-M2.7",
+        "Nemotron-3-Nano",
+        "Qwen3-Coder-480B",
+        "claude-opus-4-5",
+        "claude-opus-4-6",
+        "claude-sonnet-4-5",
+        "claude-sonnet-4-6"
+      ]
+    }
+  },
+  "falsification": {
+    "criterion": "Falsified if, on the public AgentBoard logs, RPP or LR ties on about as many comparisons as PR (gap under 5 percentage points), or SR is far below about 79%.",
+    "AB_SR": 78.87988629598063,
+    "AB_PR": 43.491910781013075,
+    "AB_LR": 33.26897616662686,
+    "AB_RPP": 34.92760791587252,
+    "gap_PR_minus_LR_pp": 10.222934614386219,
+    "gap_PR_minus_RPP_pp": 8.564302865140554,
+    "falsified": false
+  }
+}
