@@ -125,3 +125,8 @@ The authors never released SGRL. We regenerated it from Appendix B.1, and every 
 - **`sgrl_rebuilt/modal_logs/`:** per-call summaries of the training and reference runs.
 
 Per-step state logs were not kept; only the detected subgoal traces were saved.
+
+## Licences
+- **AgentBoard** data: GPL-2.0 (upstream).
+- **TAC** and **OHI** files: copied unmodified from the public upstream repositories at the pinned commits (OHI is MIT).
+- **TALES:** not redistributed here.
